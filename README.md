@@ -27,6 +27,12 @@
 </p>
 
 
+## Wapliss for GitHub Copilot | Wapliss para GitHub Copilot
+
+**English:** Connect your own WhatsApp to GitHub Copilot in VS Code, Copilot CLI or the Copilot app through Wapliss and its hosted MCP server. Read and summarize chats, and send messages or supported media with your confirmation. [Create a free Wapliss account](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-copilot) and follow the [Copilot setup guide](https://wapliss.com/en/copilot).
+
+**Español:** Conecta tu propio WhatsApp con GitHub Copilot en VS Code, Copilot CLI o la aplicación Copilot usando el servidor MCP de Wapliss. Consulta y resume chats, y envía mensajes o archivos compatibles con tu confirmación. [Crea una cuenta gratuita](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-copilot) y consulta la [guía de configuración para Copilot](https://wapliss.com/en/copilot).
+
 <!-- SEO-2 guide -->
 > **📘 Step-by-step guide:** [WhatsApp + GitHub Copilot (English)](https://wapliss.com/en/copilot?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-copilot)  
 > **More:** [Pricing (free plan)](https://wapliss.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-copilot) · [Security & privacy](https://wapliss.com/en/security?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-copilot) · [All assistants](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-copilot)
